@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-roboto: "Roboto", sans-serif;
+  --font-hind: "Hind Siliguri", sans-serif;
+  
+  /* Use Hind Siliguri as the primary font for Bangla support */
+  --font-sans: "Hind Siliguri", "Roboto", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
